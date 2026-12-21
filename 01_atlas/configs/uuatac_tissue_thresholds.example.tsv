@@ -1,0 +1,6 @@
+tissue	sample	arrow_path	min_tss	min_frags	max_doublet_score_stage1	max_doublet_score_stage2
+Heart	Heart	/path/to/data/uuatac/arrow_files/Heart.arrow	6	1000	100	20
+Heart	Heart_rep2	/path/to/data/uuatac/arrow_files/Heart_rep2.arrow	6	1000	100	90
+Liver	Liver	/path/to/data/uuatac/arrow_files/Liver.arrow	6	1000	80	NA
+Liver	Liver_rep2	/path/to/data/uuatac/arrow_files/Liver_rep2.arrow	6	1000	80	NA
+Stomach	Stomach	/path/to/data/uuatac/arrow_files/Stomach.arrow	6	1000	80	4

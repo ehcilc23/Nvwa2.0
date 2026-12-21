@@ -1,0 +1,20 @@
+{
+  "rna_rds": "/path/to/data/uurna/UURNA_WT_atlas_final.rds",
+  "atac_rds": "/path/to/data/uuatac/proj_mouseFemale_peak.rds",
+  "mapping_xlsx": "/path/to/resources/celltype_v1_main_celltype_mapping.xlsx",
+  "output_dir": "/path/to/work/cross_modal_integration/label_transfer",
+  "result_name": "proj_UURNA_main_celltype_transfer.rds",
+  "threads": 8,
+  "seed": 42,
+  "reduced_dims": "IterativeLSI",
+  "dims_to_use": 30,
+  "n_genes": 2000,
+  "sample_cells_atac": 10000,
+  "sample_cells_rna": 100000,
+  "min_rna_per_type_scope": 25,
+  "constraint_mode": "global",
+  "pool_immune": false,
+  "use_imputation": true,
+  "min_prediction_score": null,
+  "overwrite": false
+}
